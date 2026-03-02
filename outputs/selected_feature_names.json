@@ -1,0 +1,14 @@
+{
+  "selected_features": [
+    "mag_used",
+    "err_used",
+    "dt",
+    "fid_1",
+    "fid_2"
+  ],
+  "fid_values": [
+    1,
+    2
+  ],
+  "include_radec": false
+}
